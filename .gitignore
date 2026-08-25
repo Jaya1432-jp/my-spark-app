@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+.bsp/
+.metals/
+employees_parquet/
